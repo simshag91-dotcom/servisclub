@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Честный сервис Kia & Hyundai — Астрахань</title>
+  <meta name="description" content="Честный сервис по обслуживанию автомобилей Kia и Hyundai в Астрахани. ТО, диагностика, ремонт, детейлинг, онлайн-запись." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <div class="logo__icon">ЧС</div>
+        <div class="logo__text">
+          <strong>Честный сервис</strong>
+          <span>Kia & Hyundai • Астрахань</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#services">Услуги</a>
+        <a href="#why">Почему мы</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#detailing">Детейлинг</a>
+        <a href="#blog">Блог</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a href="tel:88512238006" class="header__phone">8 8512 238-006</a>
+
+      <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Услуги</a>
+      <a href="#why">Почему мы</a>
+      <a href="#calculator">Калькулятор</a>
+      <a href="#detailing">Детейлинг</a>
+      <a href="#blog">Блог</a>
+      <a href="#contacts">Контакты</a>
+      <a href="tel:88512238006" class="mobile-menu__phone">Позвонить</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__badge">Сервис Kia & Hyundai в Астрахани</div>
+          <h1>
+            Честное обслуживание Kia и Hyundai
+            <span>без навязанных работ и скрытых доплат</span>
+          </h1>
+          <p class="hero__text">
+            Диагностика, техническое обслуживание, ремонт двигателя, подвески, тормозной системы,
+            кондиционеров и электрики. Отдельное направление — детейлинг.
+          </p>
+
+          <div class="hero__features">
+            <span>Честная смета</span>
+            <span>Гарантия на работы</span>
+            <span>Опыт по корейским авто</span>
+            <span>Запчасти в наличии и под заказ</span>
+          </div>
+
+          <div class="hero__actions">
+            <a href="#booking" class="btn btn--primary">Записаться онлайн</a>
+            <a href="#calculator" class="btn btn--secondary">Рассчитать стоимость</a>
+          </div>
+
+          <div class="hero__contacts">
+            <div class="hero__contact-card">
+              <strong>Адрес</strong>
+              <span>Астрахань, Николая Островского, 148о/1</span>
+            </div>
+            <div class="hero__contact-card">
+              <strong>Телефон</strong>
+              <a href="tel:88512238006">8 8512 238-006</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__form-card glass">
+          <h2>Оставить заявку</h2>
+          <p>Перезвоним, проконсультируем и подберем удобное время визита.</p>
+
+          <form class="lead-form" data-form-type="Заявка с первого экрана">
+            <input type="text" name="name" class="field" placeholder="Ваше имя" required />
+            <input type="tel" name="phone" class="field" placeholder="Телефон" required />
+            <select name="brand" class="field" required>
+              <option value="">Марка автомобиля</option>
+              <option value="Kia">Kia</option>
+              <option value="Hyundai">Hyundai</option>
+            </select>
+            <textarea name="message" class="field field--textarea" placeholder="Кратко опишите задачу"></textarea>
+            <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+            <div class="form-message"></div>
+            <div class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands">
+      <div class="container">
+        <div class="brands__grid">
+          <div class="brands__item">KIA</div>
+          <div class="brands__item">HYUNDAI</div>
+          <div class="brands__item">ТО И ДИАГНОСТИКА</div>
+          <div class="brands__item">РЕМОНТ И ДЕТЕЙЛИНГ</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__label">Услуги</span>
+          <h2>Все основные работы по Kia и Hyundai в одном месте</h2>
+          <p>
+            Обслуживаем популярные модели Kia и Hyundai, выполняем как регламентные работы,
+            так и сложный ремонт с понятным согласованием стоимости.
+          </p>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card">
+            <div class="card__icon">ТО</div>
+            <h3>Плановое ТО</h3>
+            <p>Замена масла, фильтров, свечей, жидкостей и расходников по регламенту.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">DI</div>
+            <h3>Компьютерная диагностика</h3>
+            <p>Поиск ошибок, анализ параметров и определение причин неисправностей.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">ХД</div>
+            <h3>Ремонт ходовой</h3>
+            <p>Амортизаторы, стойки, рычаги, сайлентблоки, подшипники и рулевые элементы.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">TR</div>
+            <h3>Тормозная система</h3>
+            <p>Колодки, диски, суппорты, профилактика и обслуживание тормозной системы.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">DV</div>
+            <h3>Двигатель</h3>
+            <p>Диагностика, устранение течей, навесное оборудование и сопутствующий ремонт.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">AC</div>
+            <h3>Кондиционер</h3>
+            <p>Диагностика, заправка, поиск утечек и обслуживание системы кондиционирования.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="why">
+      <div class="container">
+        <div class="section-head section-head--light">
+          <span class="section-head__label">Почему мы</span>
+          <h2>Сервис, где клиент понимает, за что платит</h2>
+          <p>
+            Мы делаем ставку на честную диагностику, прозрачное согласование и специализацию по Kia и Hyundai.
+          </p>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card card--dark">
+            <div class="card__icon">01</div>
+            <h3>Без лишних работ</h3>
+            <p>Не навязываем замену того, что еще можно эксплуатировать без риска.</p>
+          </article>
+
+          <article class="card card--dark">
+            <div class="card__icon">02</div>
+            <h3>Специализация на корейских авто</h3>
+            <p>Знаем типовые проблемы и особенности обслуживания Kia и Hyundai.</p>
+          </article>
+
+          <article class="card card--dark">
+            <div class="card__icon">03</div>
+            <h3>Прозрачная смета</h3>
+            <p>Сначала диагностика и согласование, только потом выполнение работ.</p>
+          </article>
+
+          <article class="card card--dark">
+            <div class="card__icon">04</div>
+            <h3>Гарантия на работы</h3>
+            <p>Фиксируем выполненные работы и отвечаем за качество ремонта.</p>
+          </article>
+
+          <article class="card card--dark">
+            <div class="card__icon">05</div>
+            <h3>Удобная запись</h3>
+            <p>Оставляете заявку на сайте — мы связываемся и подтверждаем визит.</p>
+          </article>
+
+          <article class="card card--dark">
+            <div class="card__icon">06</div>
+            <h3>Удобное расположение</h3>
+            <p>Астрахань, Николая Островского, 148о/1 — легко найти и удобно приехать.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__label">Калькулятор</span>
+          <h2>Предварительный расчет стоимости</h2>
+          <p>
+            Это ориентировочная оценка. Точная стоимость зависит от модели, состояния автомобиля
+            и результатов диагностики.
+          </p>
+        </div>
+
+        <div class="split">
+          <div class="split__col">
+            <div class="panel">
+              <form id="calcForm">
+                <div class="form-grid">
+                  <select id="calcBrand" class="field" required>
+                    <option value="">Марка</option>
+                    <option value="Kia">Kia</option>
+                    <option value="Hyundai">Hyundai</option>
+                  </select>
+
+                  <input id="calcModel" type="text" class="field" placeholder="Модель" required />
+                </div>
+
+                <div class="form-grid">
+                  <select id="calcService" class="field" required>
+                    <option value="">Вид работ</option>
+                    <option value="to">Плановое ТО</option>
+                    <option value="diagnostic">Диагностика</option>
+                    <option value="suspension">Подвеска</option>
+                    <option value="brakes">Тормозная система</option>
+                    <option value="engine">Двигатель</option>
+                    <option value="ac">Кондиционер</option>
+                  </select>
+
+                  <select id="calcUrgency" class="field">
+                    <option value="normal">Стандартно</option>
+                    <option value="urgent">Срочно</option>
+                  </select>
+                </div>
+
+                <textarea id="calcComment" class="field field--textarea" placeholder="Опишите проблему или нужные работы"></textarea>
+
+                <div class="form-grid">
+                  <input id="calcName" type="text" class="field" placeholder="Ваше имя" required />
+                  <input id="calcPhone" type="tel" class="field" placeholder="Телефон" required />
+                </div>
+
+                <button type="button" id="calcBtn" class="btn btn--primary btn--full">Рассчитать</button>
+
+                <div class="calc-result" id="calcResult">
+                  <span>Предварительная стоимость</span>
+                  <strong id="calcPrice">—</strong>
+                  <p>После расчета вы сможете сразу отправить заявку.</p>
+                </div>
+
+                <button type="button" id="sendCalcBtn" class="btn btn--secondary btn--full" disabled>
+                  Отправить расчет
+                </button>
+
+                <div class="form-message" id="calcMessage"></div>
+              </form>
+            </div>
+          </div>
+
+          <div class="split__col" id="booking">
+            <div class="panel panel--accent">
+              <h3>Онлайн-запись</h3>
+              <p class="panel__text">Оставьте данные, и мы свяжемся с вами для подтверждения времени.</p>
+
+              <form class="lead-form" data-form-type="Онлайн-запись">
+                <div class="form-grid">
+                  <input type="text" name="name" class="field" placeholder="Ваше имя" required />
+                  <input type="tel" name="phone" class="field" placeholder="Телефон" required />
+                </div>
+
+                <div class="form-grid">
+                  <input type="date" name="date" class="field" required />
+                  <select name="time" class="field" required>
+                    <option value="">Время</option>
+                    <option value="09:00–11:00">09:00–11:00</option>
+                    <option value="11:00–13:00">11:00–13:00</option>
+                    <option value="13:00–15:00">13:00–15:00</option>
+                    <option value="15:00–17:00">15:00–17:00</option>
+                    <option value="17:00–19:00">17:00–19:00</option>
+                  </select>
+                </div>
+
+                <div class="form-grid">
+                  <select name="brand" class="field" required>
+                    <option value="">Марка</option>
+                    <option value="Kia">Kia</option>
+                    <option value="Hyundai">Hyundai</option>
+                  </select>
+
+                  <input type="text" name="model" class="field" placeholder="Модель автомобиля" required />
+                </div>
+
+                <textarea name="message" class="field field--textarea" placeholder="Что нужно сделать"></textarea>
+
+                <button type="submit" class="btn btn--primary btn--full">Отправить запись</button>
+                <div class="form-message"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="detailing">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__label">Детейлинг</span>
+          <h2>Уход за автомобилем как отдельное направление</h2>
+          <p>
+            Кроме обслуживания и ремонта, можно предложить клиентам эстетический уход за автомобилем.
+          </p>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card">
+            <div class="card__icon">DM</div>
+            <h3>Детейлинг-мойка</h3>
+            <p>Тщательная мойка кузова, очистка труднодоступных элементов и безопасная сушка.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">HS</div>
+            <h3>Химчистка салона</h3>
+            <p>Чистка сидений, пола, потолка, дверных карт, багажника и пластиковых элементов.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">PZ</div>
+            <h3>Полировка и защита</h3>
+            <p>Восстановление блеска кузова и нанесение защитных составов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="certificates">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__label">Награды и сертификаты</span>
+          <h2>Блок для подтверждения доверия</h2>
+          <p>
+            Пока здесь можно разместить демонстрационные карточки. Позже замените их на реальные фотографии документов.
+          </p>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card certificate">
+            <span class="certificate__tag">Сертификат</span>
+            <h3>Подготовка специалистов</h3>
+            <p>Подтверждение квалификации мастеров и обучения по диагностике и ремонту.</p>
+          </article>
+
+          <article class="card certificate">
+            <span class="certificate__tag">Партнерство</span>
+            <h3>Проверенные поставщики</h3>
+            <p>Работа с надежными поставщиками запчастей и расходных материалов.</p>
+          </article>
+
+          <article class="card certificate">
+            <span class="certificate__tag">Доверие клиентов</span>
+            <h3>Репутация сервиса</h3>
+            <p>Этот блок можно использовать для наград, грамот и благодарственных писем.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="blog">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__label">Блог</span>
+          <h2>Полезные статьи о ремонте и обслуживании</h2>
+          <p>
+            Такие материалы помогают продвигать сайт в поиске и показывают экспертность сервиса.
+          </p>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="blog-card">
+            <div class="blog-card__cover">ТО И ОБСЛУЖИВАНИЕ</div>
+            <div class="blog-card__body">
+              <h3>Когда менять масло в Kia и Hyundai</h3>
+              <p>Разбираем оптимальные интервалы замены масла в городских условиях.</p>
+              <a href="#">Читать статью</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card__cover">ПОДВЕСКА И ДИАГНОСТИКА</div>
+            <div class="blog-card__body">
+              <h3>Почему стучит подвеска</h3>
+              <p>Какие элементы чаще всего становятся причиной шума и люфта.</p>
+              <a href="#">Читать статью</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card__cover">КОНДИЦИОНЕР</div>
+            <div class="blog-card__body">
+              <h3>Когда нужна заправка кондиционера</h3>
+              <p>Поясняем, как понять, что система работает уже не так эффективно, как должна.</p>
+              <a href="#">Читать статью</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="reviews">
+      <div class="container">
+        <div class="section-head section-head--light">
+          <span class="section-head__label">Отзывы</span>
+          <h2>Что важно клиентам</h2>
+          <p>Позже здесь можно разместить реальные отзывы из карт и справочников.</p>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card card--dark review">
+            <div class="review__stars">★★★★★</div>
+            <h3>Все по делу</h3>
+            <p>Приезжал на диагностику, все объяснили простыми словами, без лишних услуг.</p>
+          </article>
+
+          <article class="card card--dark review">
+            <div class="review__stars">★★★★★</div>
+            <h3>Нормальная прозрачная цена</h3>
+            <p>Согласовали стоимость заранее, после ремонта никаких сюрпризов не было.</p>
+          </article>
+
+          <article class="card card--dark review">
+            <div class="review__stars">★★★★★</div>
+            <h3>Удобная запись</h3>
+            <p>Оставил заявку, быстро перезвонили и подобрали удобное время для ТО.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__label">Контакты</span>
+          <h2>Приезжайте в Честный сервис</h2>
+          <p>Работаем в Астрахани, обслуживаем Kia и Hyundai. Можно позвонить или оставить заявку на сайте.</p>
+        </div>
+
+        <div class="contacts">
+          <div class="contacts__info panel">
+            <h3>Контактная информация</h3>
+            <ul class="contacts__list">
+              <li><strong>Адрес:</strong> Астрахань, Николая Островского, 148о/1</li>
+              <li><strong>Телефон:</strong> <a href="tel:88512238006">8 8512 238-006</a></li>
+              <li><strong>Режим работы:</strong> ежедневно, 09:00–19:00</li>
+              <li><strong>Марки:</strong> Kia, Hyundai</li>
+            </ul>
+
+            <div class="contacts__buttons">
+              <a href="tel:88512238006" class="btn btn--primary">Позвонить</a>
+              <a href="#booking" class="btn btn--secondary">Записаться</a>
+            </div>
+
+            <form class="lead-form contacts__form" data-form-type="Контактная форма">
+              <input type="text" name="name" class="field" placeholder="Ваше имя" required />
+              <input type="tel" name="phone" class="field" placeholder="Телефон" required />
+              <textarea name="message" class="field field--textarea" placeholder="Ваш вопрос"></textarea>
+              <button type="submit" class="btn btn--primary btn--full">Отправить</button>
+              <div class="form-message"></div>
+            </form>
+          </div>
+
+          <div class="contacts__map">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?text=%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%8C%2C%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D1%8F%20%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%20148%D0%BE%2F1&z=16"
+              allowfullscreen="true">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>© 2026 Честный сервис Kia & Hyundai</div>
+      <div>Астрахань, Николая Островского, 148о/1 • <a href="tel:88512238006">8 8512 238-006</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
